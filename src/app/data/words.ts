@@ -1,0 +1,17 @@
+export const words = [
+    "REACT", "NEXTJS", "TYPESCRIPT", "JAVASCRIPT", "TAILWIND",
+    "COMPONENTE", "ESTADO", "PROPS", "INTERFACE", "DESENVOLVIMENTO",
+    "PROGRAMACAO", "FRONTEND", "BACKEND", "API", "HTML",
+    "CSS", "NODE", "FRAMEWORK", "BIBLIOTECA", "GITHUB",
+    "VERCEL", "DEPLOY", "CODIGO", "ALGORITMO", "VARIAVEL",
+    "FUNCAO", "OBJETO", "CLASSE", "METODO", "HERANCA",
+    "COMPUTADOR", "TECLADO", "MONITOR", "INTERNET", "SISTEMA",
+    "ARQUIVO", "PASTA", "PROGRAMA", "SOFTWARE", "HARDWARE",
+    "DADOS", "INFORMACAO", "TECNOLOGIA", "DIGITAL", "VIRTUAL",
+    "CONEXAO", "REDE", "SERVIDOR", "CLIENTE", "BANCO",
+    "DADOS", "TABELA", "REGISTRO", "CAMPO", "CONSULTA"
+  ];
+  
+  export const getRandomWord = () => {
+    return words[Math.floor(Math.random() * words.length)];
+  };
